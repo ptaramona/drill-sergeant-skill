@@ -1,6 +1,38 @@
-# Drill Sergeant
+# 🫡 Drill Sergeant
 
 Lightweight governance for multi-agent teams.
+
+## System hierarchy
+
+```text
+┌──────────────────────────────┐
+│ MAIN SYSTEM                  │
+│ (ClawStation / Orchestrator) │
+└──────────────┬───────────────┘
+               │
+               ▼
+┌──────────────────────────────┐
+│ DRILL SERGEANT SKILL         │
+│ (Agent Discipline & Task     │
+│ Enforcement)                 │
+└──────────────┬───────────────┘
+               │
+   ┌───────────┼───────────┐
+   ▼           ▼           ▼
+┌───────────┐ ┌───────────┐ ┌───────────┐
+│ Task      │ │ Behavior  │ │ Monitor   │
+│ Manager   │ │ Enforcer  │ │ System    │
+│ Assigns   │ │ Prevents  │ │ Watches   │
+│ tickets   │ │ random    │ │ loops/    │
+│ and jobs  │ │ actions   │ │ stale work│
+└─────┬─────┘ └─────┬─────┘ └─────┬─────┘
+      │             │             │
+      ▼             ▼             ▼
+  ┌───────┐     ┌───────┐     ┌───────┐
+  │Agent 1│     │Agent 2│     │Agent 3│
+  │Coder  │     │Tester │     │Ops    │
+  └───────┘     └───────┘     └───────┘
+```
 
 Drill Sergeant helps enforce communication discipline and execution hygiene in shared work channels by identifying common operational failure patterns and producing clear corrective actions.
 
