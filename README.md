@@ -96,3 +96,11 @@ clawhub install drill-sergeant
 ### Local
 
 Copy this folder into your OpenClaw skills directory and load it per your normal skill workflow.
+
+## Upgrade path
+
+Drill Sergeant is the lightweight discipline layer.
+
+For full multi-agent operations (orchestration, dashboards, automation workflows, and team command center), pair it with **ClawStation**:
+
+- https://clawstation.dev
